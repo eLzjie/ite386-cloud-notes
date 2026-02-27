@@ -1,17 +1,104 @@
+/* Reset */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+/* Background */
 body {
   font-family: Arial, sans-serif;
-  background-color: #f2f2f2;
+  background: linear-gradient(135deg, #007bff, #00c6ff);
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+/* Header */
+.header {
+  text-align: center;
+  color: white;
+  margin-top: 20px;
+}
+
+.header h2 {
+  font-size: 22px;
+  letter-spacing: 1px;
+}
+
+.student-name {
+  font-size: 14px;
+  opacity: 0.9;
+}
+
+/* Main Card Container */
+.container {
+  background: white;
+  width: 400px;
+  padding: 25px;
+  margin-top: 20px;
+  border-radius: 12px;
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.2);
   text-align: center;
 }
 
+.container h1 {
+  margin-bottom: 20px;
+  color: #333;
+}
+
+/* Form */
+#noteForm {
+  display: flex;
+  gap: 10px;
+}
+
+#noteInput {
+  flex: 1;
+  padding: 8px;
+  border-radius: 6px;
+  border: 1px solid #ccc;
+  outline: none;
+}
+
+#noteInput:focus {
+  border-color: #007bff;
+}
+
+/* Button */
+button {
+  padding: 8px 12px;
+  border: none;
+  border-radius: 6px;
+  background-color: #007bff;
+  color: white;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+button:hover {
+  background-color: #0056b3;
+}
+
+/* Notes */
 #noteList {
   margin-top: 20px;
 }
 
 .note {
-  background: white;
+  background: #f4f4f4;
   padding: 10px;
-  margin: 5px auto;
-  width: 200px;
-  border-radius: 5px;
+  margin-top: 8px;
+  border-radius: 6px;
+  text-align: left;
+  font-size: 14px;
+}
+
+/* Footer */
+footer {
+  margin-top: auto;
+  padding: 15px;
+  color: white;
+  font-size: 12px;
 }
